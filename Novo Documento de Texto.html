@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlo.txt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #000; /* Fundo Totalmente Preto */
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        /* Lado do Texto: Agora ocupa 60% e tem mais espaço interno */
+        .text-section {
+            flex: 0 0 60%; 
+            padding: 80px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        /* Lado da Imagem: Agora ocupa apenas 40% (mais para a direita) */
+        .image-section {
+            flex: 0 0 40%;
+            background-image: url('https://64.media.tumblr.com/2f9d5e586c7368d0f3e3111ecc3156fe/tumblr_p83c57Rj4Q1u1rt82o6_r1_1280.png'); /* Imagem de pinheiros/natureza */
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Estilização dos Textos */
+        h1 { font-size: 1.8rem; font-weight: 300; margin-bottom: 40px; }
+        h2 { font-size: 1.1rem; font-weight: 600; margin-top: 30px; margin-bottom: 12px; color: #ddd; }
+        p, ul { font-size: 0.95rem; line-height: 1.7; color: #999; margin-bottom: 15px; }
+        ul { list-style: none; }
+        li { margin-bottom: 6px; }
+
+        a { color: #fff; text-decoration: none; border-bottom: 1px dotted #444; }
+        a:hover { border-bottom: 1px solid #fff; }
+
+        /* Ajuste para Celular: Imagem em cima, texto embaixo */
+        @media (max-width: 900px) {
+            .container { flex-direction: column; }
+            .image-section { flex: 0 0 300px; order: -1; }
+            .text-section { flex: 1; padding: 40px 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="text-section">
+            <h1>hello!</h1>
+
+            <h2>who am i</h2>
+            <p>Im Carlo, a simple guy who loves to draw and listening music.</p>
+
+            <h2>random stuff about me</h2>
+            <ul>
+                <li>- he/him</li>
+                <li>- i like to take photos</li>
+                <li>- writing is cool</li>
+                <li>- i love drawing and talk about life</li>
+                <li>- archaeology enthusiast</li>
+                <li>- happily taken</li>
+            </ul>
+
+            <h2>Socials below!</h2>
+            <p>Almost all my socials are listed down below, take a look in case you wanna see more about me!</p>
+            <p>If you want to contact me directly, dm me on BlueSky (<a href="#">carloburr.bsky.social</a>) or discord (<b>@carlobloodrain</b>).</p>
+
+            <h2>Thank you for being here.</h2>
+        </div>
+
+        <div class="image-section"></div>
+    </div>
+
+</body>
+</html>
